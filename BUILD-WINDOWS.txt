@@ -1,0 +1,24 @@
+Auto Deco — Windows build for Geometry Dash 2.2091
+
+IMPORTANT
+- This is the PATCHED SOURCE PROJECT, not a precompiled .geode file.
+- The old uploaded rayjazz.auto-deco.geode contains a DLL built for GD 2.2081 / Geode 5.11.2.
+  Do not install that old binary into GD 2.2091.
+- The patched project targets Geode SDK 6.1.0 and Geometry Dash 2.2091.
+
+Requirements
+- Geometry Dash 2.2091 (Steam)
+- Geode CLI 4.0.2 or newer
+- A C++ build environment supported by Geode (Windows build tools)
+
+Build (open Command Prompt in this project folder):
+  geode --version
+  geode sdk install
+  geode sdk install-binaries
+  geode build
+
+After a successful build, use the .geode package produced by Geode CLI for this project.
+Install it through Geode's mod installer or place it in the Geometry Dash\geode\mods folder.
+
+The trigger-string unit tests passed in the supplied source project. The in-game build and
+runtime behavior on 2.2091 have NOT been tested in this environment.
